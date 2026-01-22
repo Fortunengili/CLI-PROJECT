@@ -1,4 +1,4 @@
-# Phase 3 CLI-Project
+# CLI-Project
 The project constituted of creating a CLI that incorporated CRUD operations such as view, create, update and delete.
 It also constituted of properties such as find by ID
 It was to use SQLalchemy combined with alembic and python
